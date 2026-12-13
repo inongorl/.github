@@ -26,4 +26,4 @@ We build business software and point-of-sale hardware for companies that need th
 
 ## Get in touch
 
-Visit [inongorl.com](https://inongorl.com) or open an issue in this repository to discuss a project.
+Visit [inongo.cloud](https://inongo.cloud), email [mail@inongo.cloud](mailto:mail@inongo.cloud), or open an issue in this repository to discuss a project.
